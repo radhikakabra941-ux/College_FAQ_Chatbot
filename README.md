@@ -70,4 +70,4 @@ College FAQ Chatbot is a web-based application designed to answer common college
 This project provides a simple and user-friendly way for students to get answers to frequently asked college-related questions.
 ## Project Screenshot
 
-![College FAQ Chatbot](screenshots/chatbot.png)
+![College FAQ Chatbot](screenshots/chatbotss.png)
